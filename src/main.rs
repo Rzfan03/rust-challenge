@@ -1,0 +1,17 @@
+fn main() {
+    let mut umur = 18; // when variable is mutable, rust allow you to modify and change your variable.
+    umur = 12; // but when not mut, variable can't change = constant.
+
+    println!("{}", umur);
+}
+
+#[test]
+fn variable_type() {
+    // manifest typing
+    let Umur: i32 = 18;
+    let Tinggi: f64 = 176.9;
+
+    // type inference
+    let Age = 19;
+    let Lebar = 165.1;
+}
