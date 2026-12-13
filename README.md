@@ -10,3 +10,4 @@ GOAL : Made my own WM with rust
   - type inference
   - predefine variable
   - multiple declaration
+  - prefix underscore

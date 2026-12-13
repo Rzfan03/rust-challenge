@@ -30,7 +30,16 @@ fn variable_predefine() {
 
 #[test]
 fn variable_multiple_declaration() {
-    let (a, b, c): (i32, i64, f64) = (12, 12, 180.5);
+    let (a, mut b, c): (i32, i64, f64) = (12, 12, 180.5);
 
+    b = 120;
     print!("{} {} {}", a, b, c);
+}
+
+#[test]
+fn variable_prefix_underscore() {
+    let _name = "Rzfan03";
+    let _ = 12;
+
+    print!("Hello from Rust!");
 }
