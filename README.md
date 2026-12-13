@@ -8,3 +8,4 @@ GOAL : Made my own WM with rust
   - mutable
   - manifest typing
   - type inference
+  - predefine variable

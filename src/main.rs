@@ -15,3 +15,12 @@ fn variable_type() {
     let Age = 19;
     let Lebar = 165.1;
 }
+
+#[test]
+
+fn variable_predefine() {
+    let a: i32;
+    a = 12;
+
+    print!("{}", a);
+}
