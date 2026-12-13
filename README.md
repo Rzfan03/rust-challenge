@@ -9,3 +9,4 @@ GOAL : Made my own WM with rust
   - manifest typing
   - type inference
   - predefine variable
+  - multiple declaration

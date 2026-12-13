@@ -14,13 +14,23 @@ fn variable_type() {
     // type inference
     let Age = 19;
     let Lebar = 165.1;
+
+    println!("{} {} {} {}", Umur, Tinggi, Age, Lebar)
 }
 
 #[test]
 
 fn variable_predefine() {
     let a: i32;
-    a = 12;
+    a = 12;  // can only change once
+    // a = 120; = error
 
     print!("{}", a);
+}
+
+#[test]
+fn variable_multiple_declaration() {
+    let (a, b, c): (i32, i64, f64) = (12, 12, 180.5);
+
+    print!("{} {} {}", a, b, c);
 }
